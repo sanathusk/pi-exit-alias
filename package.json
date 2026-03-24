@@ -1,0 +1,22 @@
+{
+  "name": "pi-exit-alias",
+  "version": "1.0.0",
+  "description": "Adds /exit as alias for /quit command",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/exit-alias.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanathusk/pi-exit-alias.git"
+  },
+  "author": "Sanath Kumar U",
+  "license": "MIT",
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.62.0"
+  }
+}
