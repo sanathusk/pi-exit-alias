@@ -16,7 +16,8 @@
   },
   "author": "Sanath Kumar U",
   "license": "MIT",
-  "dependencies": {
-    "@mariozechner/pi-coding-agent": "^0.62.0"
+  "dependencies": {},
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
   }
 }
